@@ -1,0 +1,5 @@
+notebook,metric,dates,mean_daily_ic
+Nested Gradient Boosting v2,"inner IC (top 5), test/01 blocks",per block: 2 years before T_b,0.015884356418975003
+Nested Gradient Boosting v2,"inner IC (top 5), train/01 blocks",per block: 2 years before T_b,0.016010318487262535
+Nested Gradient Boosting v2,"outer IC, test/01",2017-12-05 -> 2019-12-27,0.006248456533261916
+Nested Gradient Boosting v2,"outer IC, train/01",2015-11-16 -> 2017-12-04,0.012513099711465683

@@ -1,0 +1,9 @@
+notebook,metric,dates,mean_daily_ic
+Random Forest (05 procedure),"selection IC, best candidate",2017-12-05 -> 2019-12-27,0.014855037122889396
+Random Forest (05 procedure),"selection IC, average of top 10",2017-12-05 -> 2019-12-27,0.01407430229687324
+Random Forest (05 procedure),test/01 IC,2017-12-05 -> 2019-12-27,0.012909488623126446
+Random Forest (05 procedure),train/01 IC,2015-11-16 -> 2017-12-04,0.005440423699959594
+Nested Random Forest,"inner IC (top 5), test/01 blocks",per block: 2 years before T_b,0.013726737803327907
+Nested Random Forest,"inner IC (top 5), train/01 blocks",per block: 2 years before T_b,0.010958210494633299
+Nested Random Forest,"outer IC, test/01",2017-12-05 -> 2019-12-27,0.009515184958326308
+Nested Random Forest,"outer IC, train/01",2015-11-16 -> 2017-12-04,0.009800023825496815
